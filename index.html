@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thoughtbot blog</title>
+    <style>
+        *{
+            color:#ffffff ;
+            font-family:Arial, Helvetica, sans-serif;
+            font-weight: 300px;
+        }
+        body{
+            background-color: #201313;
+        }
+        hr{
+            color: rgb(103, 91, 76);
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 100px;
+        }
+        nav ul{
+            list-style: none;
+        }
+        nav ul li{
+            display: inline-block;
+            margin: 30px;
+            
+        }
+        nav ul li a{
+            text-decoration: none;
+            font-size: 15px;
+        }
+        nav button{
+            background-color:#e03131 ;
+            border: 0ch;
+            border-radius: 20px;
+            font-size: 20px;
+            padding: 10px 6px;
+        }
+        div{
+            padding: 0 250px;
+        }
+        .button{
+            border-color: aliceblue;
+            border: 10px;
+            border-radius: 35px;
+            font-size: 20px;
+            padding: 10px 15px;
+            background-color: #201313;
+            color:#ffffff;
+            justify-content: space-between;
+        }
+        p{
+            font-size: 20px;
+        }
+        a{
+            font-size: 25px;
+            color: beige;
+        }
+        #link{
+            font-size: 15px;
+        }
+        .subscribe{
+            background-color: #e03131;
+            align-items: end;
+            border-radius: 15px;
+            font-size: 20px;
+        }
+        #subscribe{
+            background-color: #2f1c1c;
+            align-content: center;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 30px;
+            font-weight: 300px;
+        }
+        #nav{
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 250px;
+        }
+        #nav p{
+            font-size: 15px;
+        }
+        #nav p a{
+            font-size: 15px;
+        }
+        footer div ul li a{
+            font-size: 15px;
+        }
+        footer p{
+            font-size: 15px;
+        }
+        footer p a{
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+    
+    <nav>
+        <img src="./images/logo.png" alt="" width="150px">
+        <ul>
+            <li><a href="">Services</a></li>
+            <li><a href="">Case Studies</a></li>
+            <li><a href="">Blog</a></li>
+            <li><a href="">Resources</a></li>
+        </ul>
+        <button>Let's get started!</button>
+    </nav>
+        <div>
+    <h1 style="font-weight: 200; font-size: 45px;">Giant Robots Smashing Into Other Giant Robots</h1>
+    <p style="font-size: 30px;">Written by <a href="https://thoughtbot.com/" style="color: antiquewhite;">thoughtbot</a>, your expert partner for design and development.</p>
+    <hr>
+    <button class="button" style="background-color: #ffc726;"><a href="https://thoughtbot.com/blog">All Topics</a></button>
+    <button class="button">Design</button> <button class="button">Development</button>
+    <button class="button">Product</button> <a href="https://thoughtbot.com/blog/tags" style="font-size: 15px;">More topics</a><br><br>
+    </div>
+    
+    <div>
+    <a href="https://thoughtbot.com/blog/the-opinionated-thoughtbotter-extreme-programming-is-the-only-way">The Opinionated thoughtbotter: Extreme programming is the only way</a>
+    <p>In this episode, Development Director Rob Whittaker makes a bold claim: “Extreme Programming is the one true software methodology!” He and host Svenja dive into what makes Extreme Programming so powerful, how collaboration and pair programmin…</p>
+    <p id="link"><a href="https://thoughtbot.com/blog/authors/svenja-schafer" id="link">Svenja Schäfer</a>- October 30, 2025</p>
+    <a href="https://thoughtbot.com/blog/tags/podcast" id="link">PODCAST</a><br>
+    </div>
+    <div id="subscribe">
+        <h2>Sign up to receive a weekly recap from thoughtbot</h2>
+        <p>Your email address</p>
+        <button class="subscribe">Subscribe</button>
+        <p>Looking for even more ways to stay connected?</p>
+    <a href="https://thoughtbot.com/feeds">check out our feeds</a>
+    </div><br>
+    <div>
+    <a href="https://thoughtbot.com/blog/the-bike-shed-ep-480-the-president-s-doctor-with-jared-turner">The Bike Shed Ep 480: The President's Doctor with Jared Turner</a>
+    <p>Aji gets their priorities straight as they talk with fellow thoughtboter Jared Turner about his recent article titled The President’s Doctor.</p>
+    <p id="link"><a href="https://thoughtbot.com/blog/authors/aji-slater" id="link">Aji Slater </a>- October 28, 2025</p>
+    <p ><a href="https://thoughtbot.com/blog/tags/podcast" id="link">PODCAST</a><br><br>
+    </p>
+    </div>
+    <div>
+        <a href="https://thoughtbot.com/blog/extending-factory_bot-with-custom-strategies-at-thoughtbot-open-summit">Extending factory_bot with custom strategies at thoughtbot Open Summit</a>
+    <p>Learn how to make factory_bot work for your unique product needs. At thoughtbot Open Summit, Neil Carvalho and José Blanco will lead a live, hands-on session on building custom strategies. Learn how teams can extend and adapt factory_bot for complex applications.</p>
+    <p id="link"><a href="https://thoughtbot.com/blog/authors/lindsey-christensen" id="link">Lindsey christensen</a>- October 28, 2025</p>
+    <a href="https://thoughtbot.com/blog/tags/factory_bot"id="link" >FACTORY BOT,</a><a href="https://thoughtbot.com/blog/tags/rails" id="link">RAILS,</a><a href="https://thoughtbot.com/blog/tags/events" id="link">EVENTS</a><br><br>
+    </div>
+    <div>
+        <a href="https://thoughtbot.com/blog/rethinking-css-with-roux-debuting-at-thoughtbot-open-summit">Rethinking CSS with Roux - debuting at thoughtbot Open Summit</a>
+    <p>Remember Bourbon and Bitters? Meet their modern successor: Roux. Elaina Natario talks about her new CSS boilerplate that rethinks how teams structure and scale their styles without needing to reach for frameworks like Tailwind.</p>
+    <p id="link"><a href="https://thoughtbot.com/blog/authors/lindsey-christensen" id="link">Lindsey christensen</a>- October 27, 2025</p>
+    </div>
+    <div>
+        <a href="https://thoughtbot.com/blog/bridging-the-gap-between-rails-and-react-with-superglue-at-thoughtbot-open-summit">Bridging the gap between Rails and React with Superglue at thoughtbot Open Summit</a>
+    <p>Superglue creator Johny Ho will showcase how Superglue makes building interactive Rails apps with React feel as seamless as working with forms, routes, and partials. Get a first look at Superglue 2.0, learn how it works under the hood, and see why it’s redefining full-stack development the Rails way.</p>
+    <p id="link"><a href="https://thoughtbot.com/blog/authors/lindsey-christensen" id="link">Lindsey christensen</a>- October 24, 2025</p>
+    <p >
+    <a href="https://thoughtbot.com/blog/tags/superglue" id="link">SUPERGLUE,</a>
+    <a href="https://thoughtbot.com/blog/tags/events" id="link">EVENTS</a><br><br>
+    </p>
+    </div>
+    
+    <div>
+        <a href="https://thoughtbot.com/blog/announcing-the-thoughtbot-open-summit-2025-full-schedule">Announcing the thoughtbot Open Summit 2025 full schedule</a>
+    <p>From the live Administrate 1.0 release to hands-on sessions with factory_bot, Superglue and Active Agent, it’s shaping up to be a full day of open source collaboration. Check out the full lineup.</p>
+    <p id="link"><a href="https://thoughtbot.com/blog/authors/lindsey-christensen" id="link">Lindsey christensen</a>- October 23, 2025</p>
+    <P>
+    <a href="https://thoughtbot.com/blog/tags/events" id="link">EVENTS</a>,
+    <a href="https://thoughtbot.com/blog/tags/news" id="link">NEWS</a>,
+    <a href="https://thoughtbot.com/blog/tags/open-source" id="link">OPEN SOURCE</a><br><br>  
+    </P>
+    </div>
+    <div>
+        <a href="https://thoughtbot.com/blog/finding-your-niche-as-a-full-stack-designer">Finding Your Niche as a Full Stack Designer</a>
+    <p>thoughtbot’s full stack designers are multi-faceted consultants with a myriad of skills. When tackling every project’s unique problems and dynamics, how do you know which skills to apply to which team?</p>
+    <p id="link"><a href="https://thoughtbot.com/blog/authors/alex-chen" id="link">Alex Chen</a>- October 16, 2025</p>
+    <p >
+        <a href="https://thoughtbot.com/blog/tags/design" id="link">DESIGN</a>,<a href="https://thoughtbot.com/blog/tags/consulting" id="link">CONSULTING</a>,
+        <a href="https://thoughtbot.com/blog/tags/culture" id="link">CULTURE</a>
+    </p><br>
+    </div>
+    <div>
+        <a href="https://thoughtbot.com/blog/putting-our-values-to-work-rethinking-expenses">Putting our values to work: rethinking expenses</a>
+    <p>Learn how Ramp helped our remote team simplify expenses and focus on what we love.</p>
+    <p id="link"><a href="https://thoughtbot.com/blog/authors/becky-dunbar" id="link">Becky Dunbar</a>- October 15, 2025</p>
+    <p id="link">
+        <a href="https://thoughtbot.com/blog/tags/finance" id="link">FINANCE</a>,
+        <a href="https://thoughtbot.com/blog/tags/expenses" id="link">EXPENSES</a>,
+        <a href="https://thoughtbot.com/blog/tags/continuous-improvement" id="link">CONTINUOUS IMPROVEMENT</a>,
+        <a href="https://thoughtbot.com/blog/tags/values" id="link">VALUES</a>
+    </p><br>
+    </div>
+    <div>
+        <a href="https://thoughtbot.com/blog/the-opinionated-thoughtbotter-you-re-not-a-full-stack-developer-without-css">The Opinionated thoughtbotter: You're not a full-stack developer without CSS</a>
+    <p>Elaina has strong opinions for you about the importance of front end development. In this episode, host Svenja Schäfer sits down with Elaina Natario to unpack why understanding CSS is a non-negotiable for full-stack developers. Learn why Elai…</p>
+    <p id="link">
+        <a href="https://thoughtbot.com/blog/authors/elaina-natario" id="link">Elaina Natario</a> and 
+        <a href="https://thoughtbot.com/blog/authors/svenja-schafer" id="link">Svenja Schäfer </a>- October 10, 2025</p>
+        <p id="link"><a href="https://thoughtbot.com/blog/tags/podcast"id="link">PODCAST</a>
+    </p><br>
+    </div>
+    <div>
+        <a href="https://thoughtbot.com/blog/giant-robots-podcast-ep-594-ai-is-draining-with-pablo-curell">Giant Robots Podcast Ep 594: AI is Draining with Pablo Curell</a>
+    <p>Sami assesses the long term viability of AI with Pablo Curell as they break down the hype and logistics that surround the popular tool.</p>
+    <p id="link"><a href="https://thoughtbot.com/blog/authors/sami-birnbaum" id="link">Sami Birnbaum</a>- October 9, 2025</p>
+    </div>
+    <div>
+        <nav id="nav">
+        <p>1 
+        <a href="https://thoughtbot.com/blog?page=2">2</a>
+        <a href="https://thoughtbot.com/blog?page=3">3</a>
+        <a href="https://thoughtbot.com/blog?page=4">4</a>
+        <a href="https://thoughtbot.com/blog?page=5">5</a>...
+        <a href="https://thoughtbot.com/blog?page=2">Next></a>
+        <a href="https://thoughtbot.com/blog?page=265">Last>></a>
+    </p>
+    </nav>
+    </div>
+    
+    
+    <footer style="font-size: 5px;">
+        <img src="./images/logo.png" alt="" width="200px">
+            <div style="display: list-item;  unicode-bidi: isolate;">
+                <ul>
+                    <li><a href="https://thoughtbot.com/services">Services</a></li>
+                    <li><a href="https://thoughtbot.com/case-studies">Case Studies</a></li>
+                    <li><a href="https://thoughtbot.com/resources">Resources</a></li>
+                    <li><a href="https://thoughtbot.com/hire-us">Let's Talk</a></li>
+                </ul>
+            </div>
+            <div>
+                <ul>
+                    <li><a href="https://thoughtbot.com/our-company">Our Company</a></li>
+                    <li><a href="https://thoughtbot.com/jobs">Careers</a></li>
+                    <li><a href="https://thoughtbot.com/purpose">Purpose</a></li>
+                    <li><a href="https://thoughtbot.com/blog">Blog</a></li>
+                    <li><a href="https://thoughtbot.com/events">Events</a></li>
+                    <li><a href="https://github.com/sponsors/thoughtbot">Sponsor</a></li>
+                    <li><a href="https://shop.thoughtbot.com/">Store</a></li>
+                </ul>
+            </div>
+            <div>
+                <ul>
+                    <li><a href="https://thoughtbot.social/@thoughtbot">Mastodon</a></li>
+                    <li><a href="https://bsky.app/profile/thoughtbot.com">Bluesky</a></li>
+                    <li><a href="https://github.com/thoughtbot">GitHub</a></li>
+                    <li><a href="https://www.youtube.com/@thoughtbot">YouTube</a></li>
+                    <li><a href="https://www.twitch.tv/thoughtbot">Twitch</a></li>
+                    <li><a href="https://thoughtbot.com/feeds">Feeds</a></li>
+                </ul>
+            </div>
+    
+    <div style="display: flex; justify-content: end;"></div>
+        <p>© 2025 thoughtbot, inc.</p>
+        <p>The design of a robot and thoughtbot are registered trademarks of thoughtbot, inc.</p>
+    
+        <p>
+        <a href="tel:+18779762687">US: +1 (877) 9-ROBOTS</a> 
+        <a href="tel:+442038070560">UK: +44 (0)20 3807 0560</a>
+    </p> 
+    <p>Beware of fraudulent thoughtbot job listings <a href="https://thoughtbot.com/blog/fraud-alert-scammers-using-thoughtbot-name-and-logo-for-fake-app-optimization-job"> Learn more</a>
+    </p>
+    <p>
+        <a href="https://thoughtbot.com/conduct">Code of Conduct</a>
+        <a href="https://thoughtbot.com/accessibility-statement">Accessibility Statement</a>
+        <a href="https://www.iubenda.com/privacy-policy/7827608">Privacy Policy</a>
+    </p>
+    </div>
+    
+    </footer>
+</body>
+</html>
